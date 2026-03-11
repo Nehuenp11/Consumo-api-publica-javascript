@@ -1,0 +1,70 @@
+/* Fondo general */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #e6ebef);
+  margin: 0;
+  padding: 20px;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Botón */
+button {
+  display: block;
+  margin: 0 auto 20px;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Lista de comentarios/usuarios */
+#listaUsuarios {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Tarjeta de comentario */
+#listaUsuarios li {
+  background: #fff;
+  margin: 15px 0;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#listaUsuarios li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+/* Nombre del usuario */
+#listaUsuarios li strong {
+  display: block;
+  font-size: 16px;
+  color: #34495e;
+  margin-bottom: 8px;
+}
+
+/* Texto del comentario */
+#listaUsuarios li p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+}
